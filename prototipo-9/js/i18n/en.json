@@ -1,0 +1,133 @@
+{
+    "brand": "Iván Cubela",
+    "nav": {
+        "home": "Home",
+        "services": "Services",
+        "portfolio": "Portfolio",
+        "process": "Process",
+        "testimonials": "Testimonials",
+        "faq": "FAQ",
+        "contact": "Contact"
+    },
+    "hero": {
+        "subtitle": "Master Carpenter · Lakeland, FL",
+        "title": "Custom Interior Woodwork & Fine Carpentry",
+        "description": "Transforming spaces with handcrafted woodwork. Kitchens, bathrooms, living rooms, and custom furniture built to last.",
+        "cta1": "View Our Work",
+        "cta2": "Get a Quote",
+        "scroll": "Scroll down"
+    },
+    "services": {
+        "title": "Our Services",
+        "subtitle": "From concept to completion, every project receives meticulous attention to detail",
+        "kitchen": {
+            "title": "Kitchen Carpentry",
+            "text": "Custom cabinets, islands, pantry shelving, and range hoods designed to maximize space and beauty."
+        },
+        "bathroom": {
+            "title": "Bathroom Vanities",
+            "text": "Floating vanities, storage cabinets, and shelving units crafted with moisture-resistant finishes."
+        },
+        "living": {
+            "title": "Living Room Built-ins",
+            "text": "Entertainment centers, bookshelves, fireplace surrounds, and accent walls that define your space."
+        },
+        "entry": {
+            "title": "Entryway & Mudroom",
+            "text": "Organized storage solutions with benches, cubbies, and coat racks for a welcoming entrance."
+        },
+        "furniture": {
+            "title": "Custom Furniture",
+            "text": "One-of-a-kind tables, beds, desks, and shelving units tailored to your exact specifications."
+        },
+        "repair": {
+            "title": "Repair & Restoration",
+            "text": "Breathing new life into damaged furniture, cabinets, doors, and wooden structures throughout your home."
+        }
+    },
+    "portfolio": {
+        "title": "Recent Work",
+        "subtitle": "A showcase of craftsmanship and attention to detail",
+        "filterAll": "All",
+        "filterKitchen": "Kitchen",
+        "filterBathroom": "Bathroom",
+        "filterLiving": "Living Room",
+        "filterCustom": "Custom"
+    },
+    "process": {
+        "title": "How We Work",
+        "subtitle": "A proven process to bring your vision to life",
+        "step1": {
+            "title": "Initial Consultation",
+            "text": "We discuss your ideas, take measurements, and understand your needs and budget. Free in-home consultation in Lakeland area."
+        },
+        "step2": {
+            "title": "Design & Planning",
+            "text": "I create detailed plans, 3D sketches, and material recommendations. You approve every detail before we start."
+        },
+        "step3": {
+            "title": "Material Selection",
+            "text": "Choose from premium hardwoods like oak, maple, walnut, and cherry. We source quality materials for lasting results."
+        },
+        "step4": {
+            "title": "Craftsmanship",
+            "text": "Every piece is built in our Lakeland workshop with precision tools and traditional techniques. Quality control at every stage."
+        },
+        "step5": {
+            "title": "Installation & Finishing",
+            "text": "Professional installation with minimal disruption. Final walkthrough to ensure your complete satisfaction."
+        }
+    },
+    "testimonials": {
+        "title": "What Our Clients Say",
+        "subtitle": "Satisfied homeowners throughout Lakeland and Polk County"
+    },
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "subtitle": "Everything you need to know about our services",
+        "q1": {
+            "question": "What areas do you serve?",
+            "answer": "I'm based in Lakeland, FL, and serve the entire Polk County area including Winter Haven, Bartow, Auburndale, and surrounding communities. For larger projects, I also travel within a 50-mile radius."
+        },
+        "q2": {
+            "question": "How long does a typical project take?",
+            "answer": "Timeline varies by project scope. Small repairs can be done in a day. Custom furniture typically takes 2-4 weeks. Full kitchen renovations may take 4-8 weeks. I'll provide a clear timeline during our consultation."
+        },
+        "q3": {
+            "question": "Do you offer free estimates?",
+            "answer": "Yes! I provide free, no-obligation estimates for all projects. I'll visit your home, take measurements, discuss materials, and give you a detailed written quote."
+        },
+        "q4": {
+            "question": "What types of wood do you work with?",
+            "answer": "I work with a variety of hardwoods including oak, maple, walnut, cherry, mahogany, and ash. I also use quality plywoods and MDF for specific applications. We'll select the best material for your project and budget."
+        },
+        "q5": {
+            "question": "Are you licensed and insured?",
+            "answer": "Absolutely. I carry full liability insurance and all necessary licenses for Florida. Your home and project are protected throughout the entire process."
+        }
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "subtitle": "Ready to start your project? Let's talk.",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email",
+        "hours": "Business Hours",
+        "form": {
+            "name": "Full Name *",
+            "email": "Email Address *",
+            "phone": "Phone Number",
+            "service": "Service Interested In",
+            "select": "Select a service...",
+            "message": "Project Details *",
+            "submit": "Send Message"
+        }
+    },
+    "footer": {
+        "tagline": "Custom interior carpentry and fine woodwork serving Lakeland, FL and surrounding areas.",
+        "quickLinks": "Quick Links",
+        "services": "Services",
+        "contact": "Contact",
+        "rights": "All rights reserved."
+    }
+}

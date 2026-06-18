@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Iván Cubela - Master Carpenter in Lakeland, FL. Custom interior woodwork, kitchen cabinets, built-ins, and furniture repair.">
+    <meta name="keywords" content="carpenter Lakeland FL, custom woodwork, kitchen cabinets, furniture repair, interior carpentry, Iván Cubela">
+    <title>Iván Cubela | Custom Carpentry & Interior Woodwork · Lakeland, FL</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo" data-i18n="brand">Iván <span>Cubela</span></a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active" data-i18n="nav.home">Home</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link" data-i18n="nav.services">Services</a></li>
+                    <li class="nav__item"><a href="#portfolio" class="nav__link" data-i18n="nav.portfolio">Portfolio</a></li>
+                    <li class="nav__item"><a href="#process" class="nav__link" data-i18n="nav.process">Process</a></li>
+                    <li class="nav__item"><a href="#testimonials" class="nav__link" data-i18n="nav.testimonials">Testimonials</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link" data-i18n="nav.faq">FAQ</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                
+                <!-- Desktop Controls -->
+                <div class="nav__controls nav__controls--desktop">
+                    <button class="nav__theme-btn" id="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="nav__lang-toggle" id="lang-toggle" aria-label="Change language">EN</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Controls (siempre visibles) -->
+            <div class="nav__mobile-controls">
+                <button class="nav__theme-btn" id="theme-toggle-mobile" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav__lang-toggle" id="lang-toggle-mobile" aria-label="Change language">EN</button>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="nav__hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__overlay"></div>
+            <div class="hero__content container">
+                <p class="hero__subtitle" data-i18n="hero.subtitle">Master Carpenter · Lakeland, FL</p>
+                <h1 class="hero__title" data-i18n="hero.title">Custom Interior Woodwork <br>& Fine Carpentry</h1>
+                <p class="hero__description" data-i18n="hero.description">Transforming spaces with handcrafted woodwork. Kitchens, bathrooms, living rooms, and custom furniture built to last.</p>
+                <div class="hero__buttons">
+                    <a href="#portfolio" class="btn btn--primary" data-i18n="hero.cta1">View Our Work</a>
+                    <a href="#contact" class="btn btn--outline" data-i18n="hero.cta2">Get a Quote</a>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <span data-i18n="hero.scroll">Scroll down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="services.title">Our Services</h2>
+                    <p class="section__subtitle" data-i18n="services.subtitle">From concept to completion, every project receives meticulous attention to detail</p>
+                </div>
+                
+                <div class="services__grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-kitchen-set"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.kitchen.title">Kitchen Carpentry</h3>
+                        <p class="service-card__text" data-i18n="services.kitchen.text">Custom cabinets, islands, pantry shelving, and range hoods designed to maximize space and beauty.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-bath"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.bathroom.title">Bathroom Vanities</h3>
+                        <p class="service-card__text" data-i18n="services.bathroom.text">Floating vanities, storage cabinets, and shelving units crafted with moisture-resistant finishes.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.living.title">Living Room Built-ins</h3>
+                        <p class="service-card__text" data-i18n="services.living.text">Entertainment centers, bookshelves, fireplace surrounds, and accent walls that define your space.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-house-chimney"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.entry.title">Entryway & Mudroom</h3>
+                        <p class="service-card__text" data-i18n="services.entry.text">Organized storage solutions with benches, cubbies, and coat racks for a welcoming entrance.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-chair"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.furniture.title">Custom Furniture</h3>
+                        <p class="service-card__text" data-i18n="services.furniture.text">One-of-a-kind tables, beds, desks, and shelving units tailored to your exact specifications.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3 class="service-card__title" data-i18n="services.repair.title">Repair & Restoration</h3>
+                        <p class="service-card__text" data-i18n="services.repair.text">Breathing new life into damaged furniture, cabinets, doors, and wooden structures throughout your home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="section portfolio" id="portfolio">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="portfolio.title">Recent Work</h2>
+                    <p class="section__subtitle" data-i18n="portfolio.subtitle">A showcase of craftsmanship and attention to detail</p>
+                </div>
+                
+                <div class="portfolio__filters">
+                    <button class="portfolio__filter active" data-filter="all" data-i18n="portfolio.filterAll">All</button>
+                    <button class="portfolio__filter" data-filter="kitchen" data-i18n="portfolio.filterKitchen">Kitchen</button>
+                    <button class="portfolio__filter" data-filter="bathroom" data-i18n="portfolio.filterBathroom">Bathroom</button>
+                    <button class="portfolio__filter" data-filter="living" data-i18n="portfolio.filterLiving">Living Room</button>
+                    <button class="portfolio__filter" data-filter="custom" data-i18n="portfolio.filterCustom">Custom</button>
+                </div>
+                
+                <div class="portfolio__grid" id="portfolio-grid">
+                    <!-- Dynamically loaded from data.js -->
+                </div>
+                
+                <div class="portfolio__loader" id="portfolio-loader" style="display: none;">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section process" id="process">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="process.title">How We Work</h2>
+                    <p class="section__subtitle" data-i18n="process.subtitle">A proven process to bring your vision to life</p>
+                </div>
+                
+                <div class="process__timeline">
+                    <div class="process-step">
+                        <div class="process-step__number">01</div>
+                        <div class="process-step__content">
+                            <h3 data-i18n="process.step1.title">Initial Consultation</h3>
+                            <p data-i18n="process.step1.text">We discuss your ideas, take measurements, and understand your needs and budget. Free in-home consultation in Lakeland area.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="process-step__number">02</div>
+                        <div class="process-step__content">
+                            <h3 data-i18n="process.step2.title">Design & Planning</h3>
+                            <p data-i18n="process.step2.text">I create detailed plans, 3D sketches, and material recommendations. You approve every detail before we start.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="process-step__number">03</div>
+                        <div class="process-step__content">
+                            <h3 data-i18n="process.step3.title">Material Selection</h3>
+                            <p data-i18n="process.step3.text">Choose from premium hardwoods like oak, maple, walnut, and cherry. We source quality materials for lasting results.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="process-step__number">04</div>
+                        <div class="process-step__content">
+                            <h3 data-i18n="process.step4.title">Craftsmanship</h3>
+                            <p data-i18n="process.step4.text">Every piece is built in our Lakeland workshop with precision tools and traditional techniques. Quality control at every stage.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="process-step__number">05</div>
+                        <div class="process-step__content">
+                            <h3 data-i18n="process.step5.title">Installation & Finishing</h3>
+                            <p data-i18n="process.step5.text">Professional installation with minimal disruption. Final walkthrough to ensure your complete satisfaction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section testimonials" id="testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="testimonials.title">What Our Clients Say</h2>
+                    <p class="section__subtitle" data-i18n="testimonials.subtitle">Satisfied homeowners throughout Lakeland and Polk County</p>
+                </div>
+                
+                <div class="testimonials__slider" id="testimonials-slider">
+                    <!-- Dynamically loaded from data.js -->
+                </div>
+                
+                <div class="testimonials__controls">
+                    <button class="testimonials__btn" id="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <div class="testimonials__dots" id="testimonial-dots"></div>
+                    <button class="testimonials__btn" id="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section faq" id="faq">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="faq.title">Frequently Asked Questions</h2>
+                    <p class="section__subtitle" data-i18n="faq.subtitle">Everything you need to know about our services</p>
+                </div>
+                
+                <div class="faq__list">
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span data-i18n="faq.q1.question">What areas do you serve?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p data-i18n="faq.q1.answer">I'm based in Lakeland, FL, and serve the entire Polk County area including Winter Haven, Bartow, Auburndale, and surrounding communities. For larger projects, I also travel within a 50-mile radius.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span data-i18n="faq.q2.question">How long does a typical project take?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p data-i18n="faq.q2.answer">Timeline varies by project scope. Small repairs can be done in a day. Custom furniture typically takes 2-4 weeks. Full kitchen renovations may take 4-8 weeks. I'll provide a clear timeline during our consultation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span data-i18n="faq.q3.question">Do you offer free estimates?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p data-i18n="faq.q3.answer">Yes! I provide free, no-obligation estimates for all projects. I'll visit your home, take measurements, discuss materials, and give you a detailed written quote.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span data-i18n="faq.q4.question">What types of wood do you work with?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p data-i18n="faq.q4.answer">I work with a variety of hardwoods including oak, maple, walnut, cherry, mahogany, and ash. I also use quality plywoods and MDF for specific applications. We'll select the best material for your project and budget.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span data-i18n="faq.q5.question">Are you licensed and insured?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p data-i18n="faq.q5.answer">Absolutely. I carry full liability insurance and all necessary licenses for Florida. Your home and project are protected throughout the entire process.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="contact.title">Get In Touch</h2>
+                    <p class="section__subtitle" data-i18n="contact.subtitle">Ready to start your project? Let's talk.</p>
+                </div>
+                
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3 data-i18n="contact.address">Address</h3>
+                                <p>Lakeland, FL 33801<br>Polk County, Florida</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3 data-i18n="contact.phone">Phone</h3>
+                                <p>(863) 555-0189</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3 data-i18n="contact.email">Email</h3>
+                                <p>ivan.cubela@woodcraft.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3 data-i18n="contact.hours">Business Hours</h3>
+                                <p>Mon–Fri: 8am – 5pm<br>Sat: 9am – 1pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" id="contact-form" action="send.php" method="POST">
+                        <div class="form__group">
+                            <label for="name" data-i18n="contact.form.name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" data-i18n="contact.form.email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="phone" data-i18n="contact.form.phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(863) 555-0000">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="service" data-i18n="contact.form.service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="" data-i18n="contact.form.select">Select a service...</option>
+                                <option value="kitchen">Kitchen Carpentry</option>
+                                <option value="bathroom">Bathroom Vanities</option>
+                                <option value="living">Living Room Built-ins</option>
+                                <option value="custom">Custom Furniture</option>
+                                <option value="repair">Repair & Restoration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" data-i18n="contact.form.message">Project Details *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Describe your project, dimensions, materials, timeline..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.form.submit">Send Message</button>
+                        
+                        <div class="form__feedback" id="form-feedback" style="display: none;"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#home" class="footer__logo">Iván <span>Cubela</span></a>
+                    <p data-i18n="footer.tagline">Custom interior carpentry and fine woodwork serving Lakeland, FL and surrounding areas.</p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Houzz"><i class="fab fa-houzz"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                        <li><a href="#process" data-i18n="nav.process">Process</a></li>
+                        <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 data-i18n="footer.services">Services</h4>
+                    <ul>
+                        <li><a href="#services">Kitchen Cabinets</a></li>
+                        <li><a href="#services">Bathroom Vanities</a></li>
+                        <li><a href="#services">Built-in Shelving</a></li>
+                        <li><a href="#services">Custom Furniture</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__contact">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Lakeland, FL 33801</p>
+                    <p><i class="fas fa-phone"></i> (863) 555-0189</p>
+                    <p><i class="fas fa-envelope"></i> ivan@woodcraft.com</p>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; <span id="current-year"></span> Iván Cubela Carpentry. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

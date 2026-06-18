@@ -1,0 +1,133 @@
+{
+    "brand": "Iván Cubela",
+    "nav": {
+        "home": "Inicio",
+        "services": "Servicios",
+        "portfolio": "Portafolio",
+        "process": "Proceso",
+        "testimonials": "Testimonios",
+        "faq": "Preguntas",
+        "contact": "Contacto"
+    },
+    "hero": {
+        "subtitle": "Maestro Carpintero · Lakeland, FL",
+        "title": "Carpintería Interior Personalizada y Ebanistería Fina",
+        "description": "Transformando espacios con carpintería artesanal. Cocinas, baños, salas y muebles personalizados construidos para durar.",
+        "cta1": "Ver Nuestro Trabajo",
+        "cta2": "Solicitar Presupuesto",
+        "scroll": "Desplazar abajo"
+    },
+    "services": {
+        "title": "Nuestros Servicios",
+        "subtitle": "Del concepto a la finalización, cada proyecto recibe una atención meticulosa al detalle",
+        "kitchen": {
+            "title": "Carpintería de Cocina",
+            "text": "Armarios, islas, estanterías de despensa y campanas extractoras diseñados para maximizar el espacio y la belleza."
+        },
+        "bathroom": {
+            "title": "Tocadores de Baño",
+            "text": "Tocadores flotantes, armarios de almacenamiento y estanterías elaborados con acabados resistentes a la humedad."
+        },
+        "living": {
+            "title": "Muebles Empotrados de Sala",
+            "text": "Centros de entretenimiento, librerías, marcos de chimenea y paredes decorativas que definen su espacio."
+        },
+        "entry": {
+            "title": "Recibidor y Guardarropa",
+            "text": "Soluciones de almacenamiento organizadas con bancos, compartimentos y percheros para una entrada acogedora."
+        },
+        "furniture": {
+            "title": "Muebles Personalizados",
+            "text": "Mesas, camas, escritorios y estanterías únicas adaptadas a sus especificaciones exactas."
+        },
+        "repair": {
+            "title": "Reparación y Restauración",
+            "text": "Dando nueva vida a muebles, armarios, puertas y estructuras de madera dañados en todo su hogar."
+        }
+    },
+    "portfolio": {
+        "title": "Trabajos Recientes",
+        "subtitle": "Una muestra de artesanía y atención al detalle",
+        "filterAll": "Todos",
+        "filterKitchen": "Cocina",
+        "filterBathroom": "Baño",
+        "filterLiving": "Sala",
+        "filterCustom": "Personalizado"
+    },
+    "process": {
+        "title": "Cómo Trabajamos",
+        "subtitle": "Un proceso probado para hacer realidad su visión",
+        "step1": {
+            "title": "Consulta Inicial",
+            "text": "Discutimos sus ideas, tomamos medidas y entendemos sus necesidades y presupuesto. Consulta gratuita a domicilio en el área de Lakeland."
+        },
+        "step2": {
+            "title": "Diseño y Planificación",
+            "text": "Creo planos detallados, bocetos 3D y recomendaciones de materiales. Usted aprueba cada detalle antes de comenzar."
+        },
+        "step3": {
+            "title": "Selección de Materiales",
+            "text": "Elija entre maderas nobles como roble, arce, nogal y cerezo. Obtenemos materiales de calidad para resultados duraderos."
+        },
+        "step4": {
+            "title": "Artesanía",
+            "text": "Cada pieza se construye en nuestro taller de Lakeland con herramientas de precisión y técnicas tradicionales. Control de calidad en cada etapa."
+        },
+        "step5": {
+            "title": "Instalación y Acabado",
+            "text": "Instalación profesional con mínima interrupción. Recorrido final para garantizar su completa satisfacción."
+        }
+    },
+    "testimonials": {
+        "title": "Lo Que Dicen Nuestros Clientes",
+        "subtitle": "Propietarios satisfechos en Lakeland y el condado de Polk"
+    },
+    "faq": {
+        "title": "Preguntas Frecuentes",
+        "subtitle": "Todo lo que necesita saber sobre nuestros servicios",
+        "q1": {
+            "question": "¿Qué áreas atiende?",
+            "answer": "Estoy ubicado en Lakeland, FL, y atiendo todo el condado de Polk, incluyendo Winter Haven, Bartow, Auburndale y comunidades cercanas. Para proyectos más grandes, también viajo en un radio de 50 millas."
+        },
+        "q2": {
+            "question": "¿Cuánto tiempo toma un proyecto típico?",
+            "answer": "El tiempo varía según el alcance. Reparaciones pequeñas se pueden hacer en un día. Muebles personalizados típicamente toman de 2 a 4 semanas. Renovaciones completas de cocina pueden tomar de 4 a 8 semanas. Proporcionaré un cronograma claro durante nuestra consulta."
+        },
+        "q3": {
+            "question": "¿Ofrece presupuestos gratuitos?",
+            "answer": "¡Sí! Proporciono presupuestos gratuitos sin compromiso para todos los proyectos. Visitaré su hogar, tomaré medidas, discutiré materiales y le daré una cotización detallada por escrito."
+        },
+        "q4": {
+            "question": "¿Con qué tipos de madera trabaja?",
+            "answer": "Trabajo con una variedad de maderas duras incluyendo roble, arce, nogal, cerezo, caoba y fresno. También uso madera contrachapada de calidad y MDF para aplicaciones específicas. Seleccionaremos el mejor material para su proyecto y presupuesto."
+        },
+        "q5": {
+            "question": "¿Tiene licencia y seguro?",
+            "answer": "Absolutamente. Tengo seguro de responsabilidad civil completo y todas las licencias necesarias para Florida. Su hogar y proyecto están protegidos durante todo el proceso."
+        }
+    },
+    "contact": {
+        "title": "Póngase en Contacto",
+        "subtitle": "¿Listo para comenzar su proyecto? Hablemos.",
+        "address": "Dirección",
+        "phone": "Teléfono",
+        "email": "Correo Electrónico",
+        "hours": "Horario de Atención",
+        "form": {
+            "name": "Nombre Completo *",
+            "email": "Correo Electrónico *",
+            "phone": "Número de Teléfono",
+            "service": "Servicio de Interés",
+            "select": "Seleccione un servicio...",
+            "message": "Detalles del Proyecto *",
+            "submit": "Enviar Mensaje"
+        }
+    },
+    "footer": {
+        "tagline": "Carpintería interior personalizada y ebanistería fina sirviendo a Lakeland, FL y áreas circundantes.",
+        "quickLinks": "Enlaces Rápidos",
+        "services": "Servicios",
+        "contact": "Contacto",
+        "rights": "Todos los derechos reservados."
+    }
+}
